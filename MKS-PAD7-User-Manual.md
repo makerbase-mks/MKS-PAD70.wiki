@@ -25,21 +25,21 @@ MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wif
 - Connect by AUX-1
 ![2_connect_aux](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/2_connect_aux.png)
 - Connect by USB
-![3_connect_usb](https://github.com/makerbase-mks/MKS-PAD70/hardware/Image/3_connect_usb.PNG "3_connect_usb")
+![3_connect_usb](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/3_connect_usb.png)
 - After finish connecting,then set the Connect type and Baudrate in Pad
 - NOTE:The Baudrate must be the same as the motherboard setting
-![1_connect_setting](https://github.com/makerbase-mks/MKS-PAD70/hardware/Image/1_connect_setting.png "1_connect_setting")   
+![1_connect_setting](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/1_connect_setting.png)   
 ## How to setting
 - Tap on the screen  "Tool box---Setting"
 - Enter the interface to set the parameters of the printer.After setting up, remember to click "save".
-![4_setting](https://github.com/makerbase-mks/MKS-PAD70/hardware/Image/4_setting.png "4_setting")    
+![4_setting](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/4_setting.png)    
 ## How to print 
 - Click "start printing" under PAD. Enter the file selection interface. 
 - You can select files from different file systems 
 - Select the file and click OK. You can start printing.
 - Note：Support gcode files and STL files, can be sliced in PAD7
-![5_printing_select_file](https://github.com/makerbase-mks/MKS-PAD70/hardware/Image/5_printing_select_file.png "5_printing_select_file")
-![6_printing_done](https://github.com/makerbase-mks/MKS-PAD70/hardware/Image/6_printing_done.png "6_printing_done")
+![5_printing_select_file](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/5_printing_select_file.png)
+![6_printing_done](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/6_printing_done.png)
 # Note
 - Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
 - Thank you for using MKS products. If you have any questions during use, please contact us in time and we will work with you to solve it.
