@@ -23,7 +23,7 @@ MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wif
 ## How to connect MKS board
 - There are two ways to connect the PAD7 to the motherboard
 - Connect by AUX-1
-![2_connect_aux](https://github.com/makerbase-mks/MKS-PAD70/hardware/Image/2_connect_aux.PNG "2_connect_aux")
+![2_connect_aux](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/2_connect_aux.png)
 - Connect by USB
 ![3_connect_usb](https://github.com/makerbase-mks/MKS-PAD70/hardware/Image/3_connect_usb.PNG "3_connect_usb")
 - After finish connecting,then set the Connect type and Baudrate in Pad
