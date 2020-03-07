@@ -1,5 +1,5 @@
 # Product introduction
-MKS PAD70 is a android pad with 7inch capacitance screen developed by makerbase.It is a multifunction 3D printer smart display integrated with model display,gcode visualizer,online slicing,cloud printing, remote monitor, and so on
+MKS PAD7 is a android pad with 7inch capacitance screen developed by makerbase.It is a multifunction 3D printer smart display integrated with model display,gcode visualizer,online slicing,cloud printing, remote monitor, and so on
 # Features
 - 7-inch 1024*600 full color capacitance screen,sensitive and accurate touch.
 - Built in model library, online slicing, modify slice parameters.
