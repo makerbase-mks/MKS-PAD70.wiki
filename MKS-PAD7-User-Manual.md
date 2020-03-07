@@ -12,17 +12,11 @@ MKS Robin Nano 32Bit Control Board, support Marlin2.0, 3.5 tft touch screen, wif
 - Support USB or AUX-1 connect MKS board.
 
 # Board display
-
-
+![MKS PAD70](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/MKS_PAD70.png)
 # Dimensions
-
-
-# Pin
-
-
+![MKS PAD70 SIZE](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/MKS_PAD70_Size.png)
 # Board wiring diagram
-
-
+![MKS PAD70 WIRING](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/MKS_PAD70_Wiring.png)
 # Firmware
 
 # Note
