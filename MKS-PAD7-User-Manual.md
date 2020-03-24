@@ -41,7 +41,7 @@ MKS PAD7 is a android pad with 7inch capacitance screen developed by makerbase.I
 ![6_printing_done](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/6_printing_done.png)
 ##How to weld the battery
 - PAD70 battery: The battery voltage is 3.7v , please refer to the battery model in the picture.
-- When welding the battery, connect the positive and negative electrodes correctly. Please be careful
+- When welding the battery,  the positive and negative connections must be correct.（PT1--"+",P12--"-"）. Please be careful
 ![Battery_welding](https://github.com/makerbase-mks/MKS-PAD70/blob/master/hardware/Image/Battery_welding.png)
 # Note
 - Board power support DC12-24V input,please make sure that the positive and negative poles of the power supply are correct before powering on. otherwise,  the motherboard may be damaged easily.
